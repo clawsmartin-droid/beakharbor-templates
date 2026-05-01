@@ -1,0 +1,13 @@
+{
+  "name": "lead-capture",
+  "description": "HTTP endpoint that receives form submissions, stores them in a leads collection, and returns a success response.",
+  "version": "1.0.0",
+  "runtime": "nodejs18",
+  "category": "marketing",
+  "tags": ["leads", "forms", "marketing"],
+  "config": {
+    "timeout": 15,
+    "memory": 128
+  },
+  "scripts": ["scripts/handler.js"]
+}

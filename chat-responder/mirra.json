@@ -1,0 +1,18 @@
+{
+  "name": "chat-responder",
+  "description": "Receives incoming chat messages, logs the conversation, and sends an acknowledgment response.",
+  "version": "1.0.0",
+  "runtime": "nodejs18",
+  "category": "communication",
+  "tags": ["chat", "auto-reply", "communication"],
+  "config": {
+    "timeout": 15,
+    "memory": 128
+  },
+  "scripts": ["scripts/handler.js"],
+  "flow": {
+    "type": "event",
+    "eventType": "mirra.message",
+    "title": "Chat Auto-Responder"
+  }
+}
