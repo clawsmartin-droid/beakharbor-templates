@@ -1,0 +1,13 @@
+{
+  "name": "quote-generator",
+  "description": "Captures service request details, calculates estimated price based on configurable rates, stores quote for follow-up.",
+  "version": "1.0.0",
+  "runtime": "nodejs18",
+  "category": "sales",
+  "tags": ["quotes", "estimates", "pricing", "sales"],
+  "config": {
+    "timeout": 15,
+    "memory": 128
+  },
+  "scripts": ["scripts/handler.js"]
+}

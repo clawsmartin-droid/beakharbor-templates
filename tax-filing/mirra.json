@@ -1,0 +1,13 @@
+{
+  "name": "tax-filing",
+  "description": "Receives tax document submissions, validates required fields, stores in structured collection, and notifies for review.",
+  "version": "1.0.0",
+  "runtime": "nodejs18",
+  "category": "professional-services",
+  "tags": ["tax", "filing", "documents", "intake"],
+  "config": {
+    "timeout": 30,
+    "memory": 256
+  },
+  "scripts": ["scripts/handler.js"]
+}
